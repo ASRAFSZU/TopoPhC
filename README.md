@@ -11,6 +11,7 @@ Standalone scientific freeware for computational topological photonics.
 ![Version](https://img.shields.io/badge/Version-1.0-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)
 ![License](https://img.shields.io/badge/License-Freeware-green)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25149486.svg)](https://doi.org/10.5281/zenodo.25149486)
 ![Polarization](https://img.shields.io/badge/Polarization-TE-orange)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Not_Required-brightgreen)
 
@@ -111,9 +112,24 @@ https://doi.org/10.1002/qute.201900117
 
 If you use TopoPhC in your research, please cite:
 
-Asrafali, B. (2026). TopoPhC: Topological Photonic Crystal Analyzer (Version 1.0) [Computer software].
+Asrafali, B. (2026). *TopoPhC: Topological Photonic Crystal Analyzer* (Version 1.0.0) [Computer software]. Zenodo.
 
-https://github.com/ASRAFSZU/TopoPhC
+https://doi.org/10.5281/zenodo.25149486
+
+### BibTeX
+
+```bibtex
+@software{asrafali2026topophc,
+  author    = {Asrafali, Barkathulla},
+  title     = {TopoPhC: Topological Photonic Crystal Analyzer},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25149486},
+  url       = {https://doi.org/10.5281/zenodo.25149486}
+}
+```
+
 
 ## Developer
 
