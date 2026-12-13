@@ -1,0 +1,14 @@
+TopoPhC v1.0 — Proposed freeware license
+Copyright (c) 2026. All rights reserved by the applicable rights holder(s).
+
+Subject to approval by the applicable rights holder(s), permission is granted to install and use the compiled TopoPhC software without charge for personal, educational and noncommercial academic research purposes, and to publish results obtained using it. Users are requested to acknowledge and cite the software in scholarly publications.
+
+Unmodified copies of the original distribution may be shared without charge for these purposes, provided this license and accompanying notices are retained and third-party redistribution terms are respected.
+
+Commercial use, sale, paid redistribution, and distribution of modified versions require prior written permission from the applicable rights holder(s). No source-code license is granted. Reverse engineering and modification are prohibited except to the extent expressly permitted by applicable law.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE RIGHTS HOLDERS AND CONTRIBUTORS SHALL NOT BE LIABLE FOR DAMAGES ARISING FROM USE OF THE SOFTWARE. USERS ARE RESPONSIBLE FOR INDEPENDENT VALIDATION OF SCIENTIFIC RESULTS.
+
+Third-party components, including MATLAB Runtime, remain subject to their respective license terms. This license does not grant rights in those components.
+
+
