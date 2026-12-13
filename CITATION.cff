@@ -2,7 +2,27 @@ cff-version: 1.2.0
 message: "If you use TopoPhC in your research, please cite this software."
 title: "TopoPhC: Topological Photonic Crystal Analyzer"
 type: software
+
 authors:
   - family-names: Asrafali
     given-names: Barkathulla
-version: "1.0"
+    affiliation: Shenzhen University
+
+version: "1.0.0"
+date-released: "2026-12-13"
+doi: "10.5281/zenodo.25149486"
+
+url: "https://github.com/ASRAFSZU/TopoPhC"
+repository-code: "https://github.com/ASRAFSZU/TopoPhC"
+
+keywords:
+  - Topological photonics
+  - Photonic crystals
+  - Berry curvature
+  - Berry phase
+  - Chern number
+  - Valley Chern number
+  - Wilson loop
+  - Computational electromagnetics
+  - COMSOL Multiphysics
+  - Scientific software
